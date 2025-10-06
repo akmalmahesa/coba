@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f8ff;
+    margin: 0;
+    padding: 0;
+}
+
+
+.bio {
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.nama {
+    color: #73e639;
+    font-weight: bold;
+}
+
+h1 {
+    text-align: center;
+    color: #00356a;
+}
+
+h2 {
+    color: #00bbff;
+    padding-bottom: 2px;
+}
+
+p {
+    line-height: 1.2;
+    color: #555;
+}
+
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 8px;
+    color: #444;
+    font-weight: bold;
+}
